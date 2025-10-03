@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>noors kitchen form</title>
+    <style>
+       
+        label {
+            font-weight: bold;
+        }
+        fieldset {
+            border: 1px solid #df340913;
+            padding: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+        body {
+            background-color: #fa130356;
+            text-align: center;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        table {
+            width: 50%;
+            border-collapse: collapse;
+            margin: 0 auto;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid #000000;
+            padding: 8px;
+        }
+        b {
+            color: #d12e28;
+             font-family: 'Brush Script MT';
+            font-size: 200%;
+        }
+        #myButton {
+            background-color: #8B4513;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            position: absolute
+            
+            50%;
+            left: 50%;
+            border-radius: 20px
+        }
+        h1 {
+            font-size: 60px;
+            margin-bottom: 20px;
+            color: #d12e28;
+            text-shadow: 2px 2px #8B4513;
+            font-family: 'Brush Script MT';
+        }
+       button {
+            background-color: #8B4513;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;border-radius: 23px
+        }
+        </style>
+
+  
+</head>
+<body>
+    <h1>Noor's Kitchen </h1>
+  <form action="form"></form>
+  <label for="name">Name:
+    <input type="text" id="name" name="name" placeholder="Enter your name">
+  </label>
+  <br><br>
+  <label for="email">Email:
+    <input type="email" id="email" name="email" placeholder="Enter your email">
+  </label>
+  <br><br>
+  <label for="phone">Phone:
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+  </label>  
+  <br><br>
+  <button type="submit">Submit</button>
+  <br><br>
+  <fieldset>
+    <legend>Cakes</legend>
+<label for="cake-type">Choose a cake type:</label>
+<select id="cake-type" name="cake-type">
+  <option value="chocolate">Chocolate</option>
+  <option value="vanilla">Vanilla</option>
+  <option value="red-velvet">Red Velvet</option>
+</select>
+</fieldset>
+<br><br>
+<fieldset>
+    <legend>Pastries</legend>
+    <label for="pastry-type">Choose a pastry type:</label>
+   <input type="radio" name="pastry-type" id="croissant" value="croissant">
+   <label for="croissant">Croissant</label>
+   <input type="radio" name="pastry-type" id="danish" value="danish">
+   <label for="danish">Danish</label>
+   <input type="radio" name="pastry-type" id="eclair" value="eclair">
+   <label for="eclair">Éclair</label>
+</fieldset>
+<br><br>
+<fieldset>
+    <legend>Beverages</legend>
+    <label for="beverage-type">Choose a beverage:</label>
+   <input type="checkbox" name="beverage-type" id="coffee" value="coffee">
+   <label for="coffee">Coffee</label>
+   <input type="checkbox" name="beverage-type" id="tea" value="tea">
+   <label for="tea">Tea</label>
+   <input type="checkbox" name="beverage-type" id="juice" value="juice">
+   <label for="juice">Juice</label>
+  
+</fieldset>
+</form>
+ <input id="myButton" type="button" value="Order" onclick="alert('Thank you for visiting Noor\'s Kitchen!')">
+
+<br><br><br>
+<table><caption><h3><b>Noor's</b> Cake Price List</h3></caption>
+  <thead>
+    <tr>
+      <th>No.</th>
+      <th>Cake Type</th>
+      <th>Price</th>
+    </tr>
+  </thead>
+  <tbody>
+   
+    <tr>
+         <td>1</td>
+      <td>Chocolate</td>
+      <td>৳৭০০</td>
+    </tr>
+    <tr>
+       <td>2</td>
+      <td>Vanilla</td>
+      <td>৳৮০০</td>
+    </tr>
+    <tr>
+        <td>3</td>
+      <td>Red Velvet</td>
+      <td>৳৯০০</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <td colspan="3">Prices are subject to change</td>
+    </tr>
+  </tfoot>
+
+</table>
+
+</body>
+</html>
